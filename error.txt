@@ -1,0 +1,56 @@
+Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: C:/Users/LEGION S7/Downloads/Tajwid-Apps/tajwid-react-app/src/data/materiData.js:953:12
+  979 |          </p>
+  980 |        </div>
+  981 |        <div class="tajwid-card">
+      |                                 ^
+  982 |          <h4>
+  983 |            2.5. Mad Layin <span class="arabic-text">( مَدْ لَيِّن )</span>
+8:48:06 PM [vite] (client) Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: C:/Users/LEGION S7/Downloads/Tajwid-Apps/tajwid-react-app/src/data/materiData.js:953:12
+  979 |          </p>
+  980 |        </div>
+  981 |        <div class="tajwid-card">
+      |                                 ^
+  982 |          <h4>
+  983 |            2.5. Mad Layin <span class="arabic-text">( مَدْ لَيِّن )</span> (x2)
+8:48:06 PM [vite] Internal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: C:/Users/LEGION S7/Downloads/Tajwid-Apps/tajwid-react-app/src/data/materiData.js:953:12
+  979 |          </p>
+  980 |        </div>
+  981 |        <div class="tajwid-card">
+      |                                 ^
+  982 |          <h4>
+  983 |            2.5. Mad Layin <span class="arabic-text">( مَدْ لَيِّن )</span>
+      at TransformPluginContext._formatLog (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28999:43)        
+      at TransformPluginContext.error (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at TransformPluginContext.transform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:27082:10)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:22670:26)
+8:48:06 PM [vite] (client) Pre-transform error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: C:/Users/LEGION S7/Downloads/Tajwid-Apps/tajwid-react-app/src/data/materiData.js:953:12
+  979 |          </p>
+  980 |        </div>
+  981 |        <div class="tajwid-card">
+      |                                 ^
+  982 |          <h4>
+  983 |            2.5. Mad Layin <span class="arabic-text">( مَدْ لَيِّن )</span>
+8:48:06 PM [vite] Internal server error: Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.
+  Plugin: vite:import-analysis
+  File: C:/Users/LEGION S7/Downloads/Tajwid-Apps/tajwid-react-app/src/data/materiData.js:953:12
+  979 |          </p>
+  980 |        </div>
+  981 |        <div class="tajwid-card">
+      |                                 ^
+  982 |          <h4>
+  983 |            2.5. Mad Layin <span class="arabic-text">( مَدْ لَيِّن )</span>
+      at TransformPluginContext._formatLog (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28999:43)        
+      at TransformPluginContext.error (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at TransformPluginContext.transform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:27082:10)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/LEGION%20S7/Downloads/Tajwid-Apps/tajwid-react-app/node_modules/vite/dist/node/chunks/config.js:24542:20)
